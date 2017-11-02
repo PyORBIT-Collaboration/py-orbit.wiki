@@ -4,7 +4,7 @@ Py-ORBIT  is an open source code for simulating particle accelerators. More info
 
 ## Project structure
 The main parts of Py-ORBIT are:
-1. [Core](#Core) contains C++ and Python code that 
+1. [Core](../../py-orbit) contains C++ and Python code that provides core functionality. This part is required for running Py-ORBIT code. 
 ## Core repository 
 ## Extensions 
 
