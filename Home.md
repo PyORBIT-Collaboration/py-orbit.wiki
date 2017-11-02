@@ -1,2 +1,2 @@
 # Welcome to the PyORBIT wiki!
-## [Contribution guide](Contribution)
+## [Contribution guide](Contribution Guide)
