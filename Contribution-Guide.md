@@ -8,7 +8,14 @@ The main parts of Py-ORBIT are:
 2. Extensions provide additional functionality that is not required to run simulations. Usually extensions deal with less typical physics processes (e.g. [laser stripping](../../laser-stripping)) or interface Py-ORBIT to other accelerator codes (e.g. [PTC](../../PTC)).
 3. Site specific repositories hold code (usually Python scripts) that are specific to particular accelerator installations. 
 4. [Examples](../../examples) repository collects different example of Py-ORBIT usage, they can be machine specific or generalized. 
-## Core repository 
+## Contributing to Core
+You should cintribute to the core if your modification is applicable to general simulation of particle accelerator. 
+Examples of possible candidates could be:
++ Modification that deals with simulation of a generic node (RF gap, bending magnet etc)
++ Any bug fix to existing code.
++ Performance improvements.
+
+Since the core is the most essential part of the code, all contributions has to pass hopefully rigorous checking and testing before merging your code upstream.
 ## Extensions 
 
 
