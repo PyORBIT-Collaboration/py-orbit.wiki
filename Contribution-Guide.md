@@ -24,26 +24,7 @@ Examples of possible candidates could be:
 + GUI that plots results of simulation.
 + Glue code that interfaces Py-ORBIT to another software.
 
-Most likely you will need to create a new repository. A good example to follow is [PTC](../../PTC) extension. One can copy the makefile and modify it accordingly. Current convention assumes that extension will be compiled in a dynamic library that will be placed in *$ORBIT_ROOT/lib*.
-
-
-[PS](#site-specific-code)
-q
-q
-q
-q
-q
-q
-
-
-
-
-
-
-
-
-
-
-
+Sometime you will need to create a new repository. A good example to follow is [PTC](../../PTC) extension. One can copy the makefile and modify it accordingly. Current convention assumes that extension will be compiled in a dynamic library that will be placed in *$ORBIT_ROOT/lib*. It could be useful to implement automated testing for the new extension to make sure that modifications to the core didn't break the extension.
+It's up to extension's maintainer to enforce any policy for modifying the extension.
 
 ## Site specific code
