@@ -15,9 +15,16 @@ Examples of possible candidates could be:
 + Any bug fix to existing code.
 + Performance improvements.
 + Simulation of specific particle distribution that is of general interest.
+Since the core is the most essential part of the code, all contributions have to pass hopefully rigorous checking and testing before merging your code upstream. The only way to to merge your code is creating a pull request. Your pull request has to pass all tests - this is done automatically by continuous integration service. As of now the only test we run is building core and running a test script, but we plan to add more tests that will cover actual simulation results. You **cannot push** your changes to *master*. We will try to limit ourself to as few external dependency as possible.
 
-Since the core is the most essential part of the code, all contributions has to pass hopefully rigorous checking and testing before merging your code upstream. The only way to to merge your code is creating a pull request. Your pull request has to pass all tests - this is done automatically by continuous integration service. You **cannot push** your changes to *master*.
-## Extensions 
+## Contributing to Extensions 
+If you came up with new functionality that is of general interest you should consider implementing it as an extension.
+Examples of possible candidates could be:
++ New physics process that implements interaction with material.
++ GUI that plots results of simulation.
++ Glue code that interfaces Py-ORBIT to another software.
+
+Most likely you will need to create a new repository. A good example to follow is [PTC](../../PTC) extension. One can copy the makefile and modify it accordingly. Current convention assumes that extension will be compiled in a dynamic library that will be placed in *$ORBIT_ROOT/lib*.
 
 
 [PS](#site-specific-code)
