@@ -10,12 +10,13 @@ The main parts of Py-ORBIT are:
 4. [Examples](../../examples) repository collects different example of Py-ORBIT usage, they can be machine specific or generalized. 
 ## Contributing to Core
 You should contribute to the core if your modification is applicable to general simulation of particle accelerator. 
+For core we will try to limit number of dependencies as much as possible.
 Examples of possible candidates could be:
 + Modification that deals with simulation of a generic node (RF gap, bending magnet etc).
 + Any bug fix to existing code.
 + Performance improvements.
 + Simulation of specific particle distribution that is of general interest.
-Since the core is the most essential part of the code, all contributions have to pass hopefully rigorous checking and testing before merging your code upstream. The only way to to merge your code is creating a pull request. Your pull request has to pass all tests - this is done automatically by continuous integration service. As of now the only test we run is building core and running a test script, but we plan to add more tests that will cover actual simulation results. You **cannot push** your changes to *master*. We will try to limit ourself to as few external dependency as possible.
+Since the core is the most essential part of the code, all contributions have to pass hopefully rigorous checking and testing before merging your code upstream. The only way to to merge your code is creating a pull request. Your pull request has to pass all tests - this is done automatically by continuous integration service. As of now the only test we run is building core and running a test script, but we plan to add more tests that will cover actual simulation results. You **cannot push** your changes to *master*.
 
 ## Contributing to Extensions 
 If you came up with new functionality that is of general interest you should consider implementing it as an extension.
