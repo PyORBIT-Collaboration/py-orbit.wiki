@@ -1,4 +1,4 @@
-# &#x1F534; This is a draft of contribution guide all suggestions/corrections  are welcome. 
+# &#x1F534; This is a draft of contribution guide, all suggestions/corrections  are welcome. 
 ## Introduction
 Py-ORBIT  is an open source code for simulating particle accelerators. More information can be found at [Py-ORBIT website}(https://pyorbit-collaboration.github.io/). The code is organized in several repositories to allow flexibility of development for different institutions. All repositories are placed in one GitHub organization - [PyORBIT-Collaboration](../../). 
 
