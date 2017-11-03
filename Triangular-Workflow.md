@@ -15,8 +15,7 @@ git clone https://github.com/<your-GH-username>/py-orbit.git
 Now you have a clone of origin on your local computer in py-orbit directory
 
 3. Setup upstream
-
-    You need a way to get modifications that happened *upstream*, i.e. made by other people.
+You need a way to get modifications that happened *upstream*, i.e. made by other people.
 
 ```shell
 cd py-orbit
