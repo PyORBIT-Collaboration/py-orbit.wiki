@@ -31,13 +31,21 @@ git branch
 ```
 Now your *upmaster* branch tracks *upstream/master*.
 
-4. Synchronize local repository with upstream.
+### 4. Create a feature branch and check it out.
+```shell
+git checkout -b new-feature
+```
+### 5. Start developing on this new branch.
+Modify code, create more branches as needed etc. 
+When you are done with your development and ready to share make sure that all changes are in your feature branch *new-feature*.
 
-    There should be no changes if you are doing the whole guide from the beginning and your fork is fresh. But if you made fork some time before your fork can be outdated. 
+### 6. Synchronize local repository with upstream.
+You need to check if someone updated *upstream* while you were developing your new feature.
+ 
 ```shell
 git checkout upmaster
 git fetch upstream
-git diff --name-only usptream/upmaster
+git diff --name-only usptream/master
 ```
 Will give a list of files that are different in *upstream*. Merge them in your local repository in branch *upmaster* (if the list is not empty).
 ```shell
@@ -45,13 +53,4 @@ git merge upstream/master
 ```
 Now your *upmaster* branch in your local repository has all modifications from upstream.
 
-5. Update and initialize submodules
 
-    Submodules are separate git repositories that are embedded in your repository. 
-```shell
-git submodule deinit .
-git submodule update --init
-```
-Now you have **pyORBIT** checked out in pyORBIT sub-directory inside your **btf-linac**.
-
-6. Synchronize your local repository with *origin*
