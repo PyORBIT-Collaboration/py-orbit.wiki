@@ -12,6 +12,7 @@ This workflow is an adaptation of [GitHub triangular workflow](https://github.co
 ```shell
 git clone https://github.com/<your-GH-username>/py-orbit.git
 ```
+
 Now you have a clone of origin on your local computer in py-orbit directory
 
 3. Setup upstream 
