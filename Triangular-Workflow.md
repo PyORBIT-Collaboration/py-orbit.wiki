@@ -49,6 +49,17 @@ Will give a list of files that are different in *upstream*. Merge them in your l
 ```shell
 git merge upstream/master
 ```
-Now your *upmaster* branch in your local repository has all modifications from upstream.
+Now your *upmaster* branch in your local repository has all modifications from upstream. Your local copy has at least three branches:
+* *upmaster* reflects the most recent state of the upstream
+* *new-feature* contains your modifications made while developing the new feature.
+* *master* is common ascendant of *upmaster* and *new-feature*, it reflects the state of the *upstream* at the moment you of your fork synchronization with *upstream* (or when you forked).
+### 7. Test your modifications
+While you were developing new feature others probably changed the code as well. So you need to merge your *new-feature*  and *upmaster* and ensure that the code is still in working condition.
+
+```shell
+git checkout new-feature 
+git merge upmaster
+```
+Fix possible conflicts and test the code.
 
 
