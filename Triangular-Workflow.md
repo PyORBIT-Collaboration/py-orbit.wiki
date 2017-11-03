@@ -12,7 +12,7 @@ This workflow is an adaptation of [GitHub triangular workflow](https://github.co
 ```shell
 git clone https://github.com/<your-GH-username>/py-orbit.git
 ```
-    Now you have a clone of origin on your local computer in py-orbit directory
+Now you have a clone of origin on your local computer in py-orbit directory
 
 3. Setup upstream
 
@@ -23,7 +23,7 @@ cd py-orbit
 git remote add upstream https://github.com/PyORBIT-Collaboration/py-orbit.git
 git remote -v
 ```
-You should see that  you got a new remote called **upstream**. Now you need a local branch that will track the *upstream* master.
+You should see that  you got a new remote called *upstream*. Now you need a local branch that will track the *upstream* master.
 
 ```shell
 git fetch upstream
