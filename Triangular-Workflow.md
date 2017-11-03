@@ -1,1 +1,54 @@
 This workflow is an adaptation of [GitHub triangular workflow](https://github.com/blog/2042-git-2-5-including-multiple-worktrees-and-triangular-workflows).
+
+
+## Getting the latest version of core on your local computer  
+1. Create a fork of **Py-ORBIT**.
+     
+    Press Fork button in [Py-ORBIT](../py-orbit). Now you have your own copy (fork or clone) of **Py-ORBIT** repository. This repository is called *origin* in this guide. The main  [Py-ORBIT](../py-orbit) repository is called *upstream*. So *origin* is a clone of *upstream*. 
+
+2. Clone your repository to your local computer
+
+    In a terminal session on your local computer run following (put your username in place of XXX)
+```shell
+git clone git@code-int.ornl.gov:xxx/btf-linac.git
+```
+    Now you have a clone of origin on your local computer in btf-linac directory
+
+3. Setup upstream
+
+    You need a way to get modifications that happened *upstream*
+```shell
+cd btf-linac
+git remote add upstream git@code-int.ornl.gov:pyORBIT/btf-linac.git
+git remote -v
+```
+    You should see that  you got a new remote called *upstream*. Now you need a local branch that will track the *upstream* master.
+```shell
+git fetch upstream
+git branch --track upmaster upstream/master
+git branch
+```
+Now your upmaster branch tracks *upstream/master*.
+
+4. Merge any changes that happened upstream.
+
+    There should be no changes if you are doing the whole guide from the beginning and your fork is fresh. But if you made fork some time before your fork can be outdated. 
+```shell
+git diff --name-only 
+```
+Will give a list of files that are different in *upstream*. Merge them in your local master (if the list is not empty).
+```shell
+git checkout master
+git merge upmaster
+```
+
+5. Update and initialize submodules
+
+    Submodules are separate git repositories that are embedded in your repository. 
+```shell
+git submodule deinit .
+git submodule update --init
+```
+Now you have **pyORBIT** checked out in pyORBIT sub-directory inside your **btf-linac**.
+
+6. Synchronize your local repository with *origin*
