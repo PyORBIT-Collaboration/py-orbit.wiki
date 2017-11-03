@@ -1,6 +1,6 @@
 # &#x1F534; This is a draft of contribution guide, all suggestions/corrections  are welcome. 
 ## Introduction
-Py-ORBIT  is an open source code for simulating particle accelerators. More information can be found at [Py-ORBIT website}(https://pyorbit-collaboration.github.io/). The code is organized in several repositories to allow flexibility of development for different institutions. All repositories are placed in one GitHub organization - [PyORBIT-Collaboration](../../). Generally speaking we encourage to use [GitHub triangular workflow](https://github.com/blog/2042-git-2-5-including-multiple-worktrees-and-triangular-workflows), but it's up to repository's maintainer how new code is merged in existing code base.  
+Py-ORBIT  is an open source code for simulating particle accelerators. More information can be found at [Py-ORBIT website}(https://pyorbit-collaboration.github.io/). The code is organized in several repositories to allow flexibility of development for different institutions. All repositories are placed in one GitHub organization - [PyORBIT-Collaboration](../../). Generally speaking we encourage to use [GitHub triangular workflow](Triangular_Workflow), but it's up to repository's maintainer how new code is merged in existing code base.  
 
 ## Project structure
 The main parts of Py-ORBIT are:
