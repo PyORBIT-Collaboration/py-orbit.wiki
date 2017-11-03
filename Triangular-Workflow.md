@@ -17,12 +17,14 @@ git clone https://github.com/<your-GH-username>/py-orbit.git
 3. Setup upstream
 
     You need a way to get modifications that happened *upstream*, i.e. made by other people.
+
 ```shell
 cd py-orbit
 git remote add upstream https://github.com/PyORBIT-Collaboration/py-orbit.git
 git remote -v
 ```
-    You should see that  you got a new remote called ***upstream***. Now you need a local branch that will track the *upstream* master.
+You should see that  you got a new remote called **upstream**. Now you need a local branch that will track the *upstream* master.
+
 ```shell
 git fetch upstream
 git branch --track upmaster upstream/master
