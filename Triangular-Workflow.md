@@ -1,7 +1,5 @@
 This workflow is an adaptation of [GitHub triangular workflow](https://github.com/blog/2042-git-2-5-including-multiple-worktrees-and-triangular-workflows).
 
-
-## Getting the latest version of core on your local computer  
 ### 1. Create a fork of **Py-ORBIT**.
      
 Press Fork button in [Py-ORBIT](../../py-orbit). Now you have your own copy (fork or clone) of **Py-ORBIT** repository. This repository is called *origin* in this guide. The main  [Py-ORBIT](../../py-orbit) repository is called *upstream*. So *origin* is a clone of *upstream*. 
