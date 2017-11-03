@@ -19,28 +19,30 @@ git clone https://github.com/<your-GH-username>/py-orbit.git
     You need a way to get modifications that happened *upstream*, i.e. made by other people.
 ```shell
 cd py-orbit
-git remote add upstream git@code-int.ornl.gov:pyORBIT/btf-linac.git
+git remote add upstream https://github.com/PyORBIT-Collaboration/py-orbit.git
 git remote -v
 ```
-    You should see that  you got a new remote called *upstream*. Now you need a local branch that will track the *upstream* master.
+    You should see that  you got a new remote called ***upstream***. Now you need a local branch that will track the *upstream* master.
 ```shell
 git fetch upstream
 git branch --track upmaster upstream/master
 git branch
 ```
-Now your upmaster branch tracks *upstream/master*.
+Now your *upmaster* branch tracks *upstream/master*.
 
-4. Merge any changes that happened upstream.
+4. Synchronize local repository with upstream.
 
     There should be no changes if you are doing the whole guide from the beginning and your fork is fresh. But if you made fork some time before your fork can be outdated. 
 ```shell
-git diff --name-only 
+git checkout upmaster
+git fetch upstream
+git diff --name-only usptream/upmaster
 ```
-Will give a list of files that are different in *upstream*. Merge them in your local master (if the list is not empty).
+Will give a list of files that are different in *upstream*. Merge them in your local repository in branch *upmaster* (if the list is not empty).
 ```shell
-git checkout master
-git merge upmaster
+git merge upstream/master
 ```
+Now your *upmaster* branch in your local repository has all modifications from upstream.
 
 5. Update and initialize submodules
 
