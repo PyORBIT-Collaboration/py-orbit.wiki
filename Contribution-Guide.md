@@ -29,3 +29,4 @@ Sometime you will need to create a new repository. A good example to follow is [
 It's up to extension's maintainer to enforce any policy for modifying the extension.
 
 ## Site specific code
+We encourage all users of Py-ORBIT to share their code. It's important to separate application scripts and core development. So newcomers will be able to learn form existing project. It's up to site maintainer to enforce any policy for modifying the site specific code. An example of site specific code can be found in [JPARC](../../JPARC_Accelerator).
