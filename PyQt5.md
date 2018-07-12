@@ -12,4 +12,4 @@ It will require **matplotlib** and **PyQt5** installation.
    ```bash
    sudo port select --set python python27
    ```
-1. Rebuild pyORBIT
+1. [Rebuild pyORBIT](https://github.com/PyORBIT-Collaboration/py-orbit)
