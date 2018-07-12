@@ -1,0 +1,15 @@
+You can use Qt5 based GUI widgets in your pyORBIT scripts.
+It will require **matplotlib** and **PyQt5** installation.
+
+## Installing on Mac
+
+1. Install Xcode, launch it, agree to all license agreements (! Important)
+1. Run port 
+   ```bash 
+   sudo port install python27 py27-matplotlib py27-pyqt5 py27-numpy
+   ```
+1. Make sure the new python is used ```bash which python```. You can use  port selection to change it
+   ```bash
+   sudo port select --set python python27
+   ```
+1. Rebuild pyORBIT
