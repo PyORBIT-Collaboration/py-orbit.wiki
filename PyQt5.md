@@ -71,7 +71,7 @@ It will require **matplotlib** and **PyQt5** installation.
    $ORBIT_ROOT/bin/pyORBIT test-qt.py
    ```
 
-## Following imports will set Qt5 as a backend for matplotlib
+## Imports to set Qt5 as a backend for matplotlib
    ```python
    import matplotlib
    matplotlib.use('Qt5Agg')
