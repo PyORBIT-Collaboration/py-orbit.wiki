@@ -18,7 +18,7 @@ It will require **matplotlib** and **PyQt5** installation.
    python test-qt.py
    ```
 
-1. [Rebuild pyORBIT](https://github.com/PyORBIT-Collaboration/py-orbit), this is needed to compile it with correct python headers/libraries.
+1. [Reinstall pyORBIT](https://github.com/PyORBIT-Collaboration/py-orbit), this is needed to compile it with correct python headers/libraries.
 
 1. Try running the same **test-qt.py** with **pyORBIT**
    ```bash
