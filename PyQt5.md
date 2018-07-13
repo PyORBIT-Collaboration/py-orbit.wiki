@@ -8,13 +8,19 @@ It will require **matplotlib** and **PyQt5** installation.
    ```bash 
    sudo port install python27 py27-matplotlib py27-pyqt5
    ```
-1. Make sure the new python is used 
+1. Select python27
    ```bash 
-   which python
-   ```
-   You can use  port selection to change it
-   ```bash
-   sudo port select --list python
    sudo port select --set python python27
    ```
-1. [Rebuild pyORBIT](https://github.com/PyORBIT-Collaboration/py-orbit)
+1. Download a test file and make sure that it works with python
+   ```bash
+   curl -o test-qt.py https://matplotlib.org/_downloads/embedding_in_qt_sgskip.py
+   python test-qt.py
+   ```
+
+1. [Rebuild pyORBIT](https://github.com/PyORBIT-Collaboration/py-orbit), this is needed to compile it with correct python headers/libraries.
+
+1. Try running the same **test-qt.py** with **pyORBIT**
+   ```bash
+   $ORBIT_ROOT/bin/pyORBIT test-qt.py
+   ```
