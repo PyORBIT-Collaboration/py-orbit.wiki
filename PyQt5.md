@@ -4,6 +4,9 @@ It will require **matplotlib** and **PyQt5** installation.
 ## Installing on Mac
 
 1. Install Xcode, launch it, agree to all license agreements (! Important)
+1. Install the latest version of [macports](https://www.macports.org/install.php). 
+
+   This guide is known to work for MacPorts-2.5.3-10.12-Sierra (on macOS Sierra 10.12)
 1. Run port 
    ```bash 
    sudo port install python27 py27-matplotlib py27-pyqt5
