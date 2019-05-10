@@ -104,7 +104,7 @@ It will require **matplotlib** and **PyQt5** installation.
    matplotlib.use('Qt5Agg')
    import matplotlib.pyplot as plt
    ```
-   Alternatively you can set an environment variable (and maybe put it in **setupEnvironment.sh** of your pyORBIT installation). 
+   Alternatively you can set an environment variable (and maybe put it in **setupEnvironment.sh** of your pyORBIT installation). More details are provided [here](https://matplotlib.org/faq/usage_faq.html?highlight=backend#what-is-a-backend).
    ```bash
    export MPLBACKEND="Qt5Agg"
    ```
