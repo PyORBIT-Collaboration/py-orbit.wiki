@@ -82,6 +82,15 @@ It will require **matplotlib** and **PyQt5** installation.
    curl -o test-qt.py https://matplotlib.org/_downloads/embedding_in_qt_sgskip.py
    python test-qt.py
    ```
+   If the script fails, try replacing 
+   ```python
+   super().__init__() 
+   ```
+   with
+   ```python
+   super(ApplicationWindow,self).__init__()
+   ```
+   in test-qt.py and run again.
 7. Proceed with [pyORBIT installation](README.md) as usual. 
 
 8. Try to run the same **test-qt.py** script with **pyORBIT** executable
